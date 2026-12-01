@@ -3,8 +3,8 @@
 #ifndef BIBBLELSP_LSP_DOCUMENT_STORE_H
 #define BIBBLELSP_LSP_DOCUMENT_STORE_H
 
-#include "lsp/json.h"
-#include "lsp/module_index.h"
+#include "BibbleLSP/json.h"
+#include "BibbleLSP/module_index.h"
 
 #include <BibbleC/diagnostic/diagnostics.h>
 

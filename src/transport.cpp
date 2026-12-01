@@ -1,6 +1,6 @@
 // Copyright 2026 Jannik Laugmand Bülow
 
-#include "lsp/transport.h"
+#include "BibbleLSP/transport.h"
 
 #ifdef _WIN32
 #include <fcntl.h>

@@ -1,7 +1,7 @@
 // Copyright 2026 Jannik Laugmand Bülow
 
-#include "lsp/document_store.h"
-#include "lsp/uri.h"
+#include "BibbleLSP/document_store.h"
+#include "BibbleLSP/uri.h"
 
 #include <BibbleC/lexer/lexer.h>
 
@@ -151,7 +151,7 @@ namespace bibblec::lsp {
         ParsedDocument& doc = mDocuments[uri];
         doc.uri = std::move(uri);
         doc.text = std::move(text);
-        doc.text += '\n'; // I am too lazy to fix the lexer      ... that comment was from the basm lsp and i'm too scared to remove this line cuz idk if the bibblec lexer works without this
+        doc.text += '\n'; // I am too lazy to fix the lexer      ... that comment was from the basm BibbleLSP and i'm too scared to remove this line cuz idk if the bibblec lexer works without this
         doc.tokens.clear();
         doc.diagnostics.clear();
 

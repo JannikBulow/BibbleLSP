@@ -1,7 +1,7 @@
 // Copyright 2026 Jannik Laugmand Bülow
 
-#include "lsp/analysis.h"
-#include "lsp/uri.h"
+#include "BibbleLSP/analysis.h"
+#include "BibbleLSP/uri.h"
 
 #include <BibbleC/parser/ast/expression/call_expression.h>
 #include <BibbleC/parser/ast/expression/variable_expression.h>

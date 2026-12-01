@@ -3,8 +3,8 @@
 #ifndef BIBBLELSP_LSP_FORMATTER_H
 #define BIBBLELSP_LSP_FORMATTER_H
 
-#include "lsp/document_store.h"
-#include "lsp/json.h"
+#include "BibbleLSP/document_store.h"
+#include "BibbleLSP/json.h"
 
 #include <optional>
 

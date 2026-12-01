@@ -3,7 +3,7 @@
 #ifndef BIBBLELSP_LSP_DISPATCHER_H
 #define BIBBLELSP_LSP_DISPATCHER_H
 
-#include "lsp/json.h"
+#include "BibbleLSP/json.h"
 
 #include <functional>
 #include <optional>

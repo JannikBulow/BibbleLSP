@@ -1,6 +1,6 @@
 // Copyright 2026 Jannik Laugmand Bülow
 
-#include "lsp/dispatcher.h"
+#include "BibbleLSP/dispatcher.h"
 
 namespace bibblec::lsp {
     void Dispatcher::onRequest(std::string method, RequestHandler handler) {

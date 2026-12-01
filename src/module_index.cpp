@@ -1,7 +1,7 @@
 // Copyright 2026 Jannik Laugmand Bülow
 
-#include "lsp/document_store.h"
-#include "lsp/module_index.h"
+#include "BibbleLSP/document_store.h"
+#include "BibbleLSP/module_index.h"
 
 #include <BibbleC/lexer/lexer.h>
 #include <BibbleC/lexer/token.h>

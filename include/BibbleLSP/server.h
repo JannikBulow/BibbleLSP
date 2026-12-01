@@ -3,12 +3,12 @@
 #ifndef BIBBLELSP_LSP_SERVER_H
 #define BIBBLELSP_LSP_SERVER_H
 
-#include "lsp/analysis.h"
-#include "lsp/dispatcher.h"
-#include "lsp/document_store.h"
-#include "lsp/formatter.h"
-#include "lsp/json.h"
-#include "lsp/module_index.h"
+#include "BibbleLSP/analysis.h"
+#include "BibbleLSP/dispatcher.h"
+#include "BibbleLSP/document_store.h"
+#include "BibbleLSP/formatter.h"
+#include "BibbleLSP/json.h"
+#include "BibbleLSP/module_index.h"
 
 #include <functional>
 #include <string>

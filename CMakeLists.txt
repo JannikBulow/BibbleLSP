@@ -38,16 +38,16 @@ set(SOURCES
 )
 
 set(HEADERS
-    include/lsp/analysis.h
-    include/lsp/dispatcher.h
-    include/lsp/document_store.h
-    include/lsp/formatter.h
-    include/lsp/json.h
-    include/lsp/module_index.h
-    include/lsp/semantic_tokens.h
-    include/lsp/server.h
-    include/lsp/transport.h
-    include/lsp/uri.h
+    include/BibbleLSP/analysis.h
+    include/BibbleLSP/dispatcher.h
+    include/BibbleLSP/document_store.h
+    include/BibbleLSP/formatter.h
+    include/BibbleLSP/json.h
+    include/BibbleLSP/module_index.h
+    include/BibbleLSP/semantic_tokens.h
+    include/BibbleLSP/server.h
+    include/BibbleLSP/transport.h
+    include/BibbleLSP/uri.h
 )
 
 source_group(TREE ${PROJECT_SOURCE_DIR} FILES ${SOURCES} ${HEADERS})

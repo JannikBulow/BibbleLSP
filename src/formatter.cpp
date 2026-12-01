@@ -1,6 +1,6 @@
 // Copyright 2026 Jannik Laugmand Bülow
 
-#include "lsp/formatter.h"
+#include "BibbleLSP/formatter.h"
 
 namespace bibblec::lsp {
     json TextEdit::serialize() const {

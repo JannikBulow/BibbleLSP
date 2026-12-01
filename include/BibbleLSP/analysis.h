@@ -3,9 +3,9 @@
 #ifndef BIBBLELSP_LSP_ANALYSIS_H
 #define BIBBLELSP_LSP_ANALYSIS_H
 
-#include "lsp/document_store.h"
-#include "lsp/json.h"
-#include "lsp/module_index.h"
+#include "BibbleLSP/document_store.h"
+#include "BibbleLSP/json.h"
+#include "BibbleLSP/module_index.h"
 
 #include <BibbleC/scope/symbol.h>
 

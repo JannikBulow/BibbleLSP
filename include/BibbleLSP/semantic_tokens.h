@@ -3,7 +3,7 @@
 #ifndef BIBBLELSP_LSP_SEMANTIC_TOKENS_H
 #define BIBBLELSP_LSP_SEMANTIC_TOKENS_H
 
-#include "lsp/json.h"
+#include "BibbleLSP/json.h"
 
 #include <BibbleC/lexer/token.h>
 

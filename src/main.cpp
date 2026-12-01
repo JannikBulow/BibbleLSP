@@ -1,8 +1,8 @@
 // Copyright 2026 Jannik Laugmand Bülow
 
-#include "lsp/dispatcher.h"
-#include "lsp/server.h"
-#include "lsp/transport.h"
+#include "BibbleLSP/dispatcher.h"
+#include "BibbleLSP/server.h"
+#include "BibbleLSP/transport.h"
 
 #include <BibbleC/type/type.h>
 

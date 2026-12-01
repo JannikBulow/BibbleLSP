@@ -1,8 +1,8 @@
 // Copyright 2026 Jannik Laugmand Bülow
 
-#include "lsp/semantic_tokens.h"
-#include "lsp/server.h"
-#include "lsp/uri.h"
+#include "BibbleLSP/semantic_tokens.h"
+#include "BibbleLSP/server.h"
+#include "BibbleLSP/uri.h"
 
 namespace bibblec::lsp {
     Server::Server(std::function<void(const std::string&)> send)
@@ -84,7 +84,7 @@ namespace bibblec::lsp {
 
         return {
             {"serverInfo", {
-                {"name", "bibble-lsp"},
+                {"name", "bibble-BibbleLSP"},
                 {"version", "0.1.0"}
             }},
             {"capabilities", {
@@ -326,7 +326,7 @@ namespace bibblec::lsp {
                 }},
                 {"severity", diag.severity},
                 {"message", diag.message},
-                {"source", "bibble-lsp"}
+                {"source", "bibble-BibbleLSP"}
             });
         }
 

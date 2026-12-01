@@ -1,6 +1,6 @@
 // Copyright 2026 Jannik Laugmand Bülow
 
-#include "lsp/semantic_tokens.h"
+#include "BibbleLSP/semantic_tokens.h"
 
 namespace bibblec::lsp {
     std::optional<SemanticTokenType> ToSemanticTokenType(lexer::TokenType tokenType) {
