@@ -34,6 +34,10 @@ namespace bibblec::lsp {
             return handleCompletion(p);
         });
 
+        dispatcher.onRequest("textDocument/onTypeFormatting", [this](const json& p) {
+           return handleOnTypeFormatting(p);
+        });
+
 
         dispatcher.onNotification("initialized", [this](const json& p) {
             handleInitialized(p);
@@ -90,6 +94,9 @@ namespace bibblec::lsp {
                 {"completionProvider", {
                     {"resolveProvider", false},
                     {"triggerCharacters", mAnalysis.getTriggerChars()}
+                }},
+                {"documentOnTypeFormattingProvider", {
+                    {"firstTriggerCharacter", "\n"}
                 }},
 
                 {"semanticTokensProvider", {
@@ -223,6 +230,31 @@ namespace bibblec::lsp {
 
         if (completion) return completion->serialize();
         return nullptr;
+    }
+
+    json Server::handleOnTypeFormatting(const json& params) {
+        std::string uri = params["textDocument"]["uri"].get<std::string>();
+
+        const json& positionJson = params["position"];
+        LspPosition position(positionJson["line"].get<uint32_t>(), positionJson["character"].get<uint32_t>());
+
+        std::string ch = params["ch"].get<std::string>();
+
+        const json& optionsJson = params["options"];
+        uint32_t tabSize = optionsJson["tabSize"].get<uint32_t>();
+        bool insertSpaces = optionsJson["insertSpaces"].get<bool>();
+
+        FormattingOptions options(tabSize, insertSpaces);
+
+        auto* document = mDocuments.get(uri);
+        std::optional<TextEdit> edit = std::nullopt;
+
+        if (document) {
+            edit = mFormatter.formatOnType(*document, position, ch, options);
+        }
+
+        if (!edit) return nullptr;
+        return edit->serialize();
     }
 
     void Server::handleInitialized(const json& params) {

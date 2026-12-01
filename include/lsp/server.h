@@ -6,6 +6,7 @@
 #include "lsp/analysis.h"
 #include "lsp/dispatcher.h"
 #include "lsp/document_store.h"
+#include "lsp/formatter.h"
 #include "lsp/json.h"
 #include "lsp/module_index.h"
 
@@ -37,6 +38,7 @@ namespace bibblec::lsp {
         ModuleIndex mModuleIndex;
         DocumentStore mDocuments;
         Analysis mAnalysis;
+        Formatter mFormatter;
         ServerState mState = ServerState::Uninitialized;
         bool mExit = false;
         int mExitCode = 1;
@@ -47,6 +49,7 @@ namespace bibblec::lsp {
         json handleHover(const json& params);
         json handleDefinition(const json& params);
         json handleCompletion(const json& params);
+        json handleOnTypeFormatting(const json& params);
 
         void handleInitialized(const json& params);
         void handleDidOpen(const json& params);
