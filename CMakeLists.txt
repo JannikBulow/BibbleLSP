@@ -29,6 +29,7 @@ set(SOURCES
     src/analysis.cpp
     src/dispatcher.cpp
     src/document_store.cpp
+    src/formatter.cpp
     src/main.cpp
     src/module_index.cpp
     src/semantic_tokens.cpp
@@ -40,6 +41,7 @@ set(HEADERS
     include/lsp/analysis.h
     include/lsp/dispatcher.h
     include/lsp/document_store.h
+    include/lsp/formatter.h
     include/lsp/json.h
     include/lsp/module_index.h
     include/lsp/semantic_tokens.h
