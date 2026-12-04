@@ -99,7 +99,7 @@ namespace bibblec::lsp {
             std::wcslen(wideResult.c_str())
         );
 
-        return WideToUtf8(wideResult);
+        return win32::WideToUtf8(wideResult);
 #else
         const auto native = path.native();
         std::string result(native.size() * 3 + 8, '\0');
@@ -119,7 +119,7 @@ namespace bibblec::lsp {
 
     inline std::filesystem::path UriToPath(const std::string& uri) {
 #ifdef _WIN32
-        const std::wstring wideUri = Utf8ToWide(uri);
+        const std::wstring wideUri = win32::Utf8ToWide(uri);
         std::wstring result(wideUri.size() + 1, L'\0');
 
         const int error = uriUriStringToWindowsFilenameW(
